@@ -1,0 +1,7 @@
+{
+  "appId": "ph.orayt.carwashvendo",
+  "appName": "Orayt Carwash Vendo",
+  "webDir": "dist",
+  "backgroundColor": "#070b14",
+  "android": { "allowMixedContent": true }
+}
